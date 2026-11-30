@@ -4,6 +4,8 @@ import { useEffect, useState, type FormEvent, type ReactNode } from "react";
 const SALT = "fb43f58d13cc8eac6ddb90e06288d8ce";
 const HASH = "05d3064d50de27b94b1eae45391d0119ae41ed46a3bec44b708fe85c937385cb";
 const ITERATIONS = 200_000;
+// Set to true to require the password again.
+const GATE_ENABLED = false;
 // Bump ACCESS_EPOCH to sign out everyone who is currently unlocked.
 const ACCESS_EPOCH = 2;
 // Lock again after this much time with no interaction.
@@ -39,13 +41,13 @@ function readUnlocked() {
 }
 
 export function PasswordGate({ children }: { children: ReactNode }) {
-  const [unlocked, setUnlocked] = useState(readUnlocked);
+  const [unlocked, setUnlocked] = useState(() => !GATE_ENABLED || readUnlocked());
   const [value, setValue] = useState("");
   const [error, setError] = useState(false);
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
-    if (!unlocked) return;
+    if (!unlocked || !GATE_ENABLED) return;
     let last = Date.now();
     const touch = () => {
       last = Date.now();
