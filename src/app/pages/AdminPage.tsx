@@ -239,7 +239,7 @@ function Panel({ token, onLock }: { token: string; onLock: () => void }) {
         }),
       });
       setSha(res.content.sha);
-      setStatus("Saved — live site updates in about a minute");
+      setStatus("Saved — live on the site within seconds (open pages refresh on their own)");
     } catch (e) {
       setHidden(prev);
       setStatus(`Save failed: ${(e as Error).message}`);
