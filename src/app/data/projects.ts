@@ -7,7 +7,7 @@ import { wireframesData } from "./wireframesData";
 import { designSystemData } from "./designSystemData";
 import { figmaFilesData } from "./figmaFilesData";
 import { assetPath } from "../lib/assetPath";
-import { HIDDEN_SLUGS } from "./hiddenProjects";
+import { getHiddenSlugs } from "./visibility";
 
 export type {
  ProcessPhase,
@@ -1867,14 +1867,17 @@ export const DEVELOPER_SLUGS = [
 ] as const;
 
 /** Projects removed from the site: no card and no page (their URLs go to 404). */
-const REMOVED_SLUGS = new Set<string>(["weebo", "CHaPPie", "50nny", ...HIDDEN_SLUGS]);
+const REMOVED_SLUGS = new Set<string>(["weebo", "CHaPPie", "50nny"]);
+/** Hidden via the admin (visibility.json / hiddenProjects.ts). Read once at load. */
+const HIDDEN_SET = new Set<string>(getHiddenSlugs());
 
 const bySlug = (list: readonly string[]) =>
  list
  .map((slug) => projects.find((p) => p.slug === slug))
  .filter((p): p is Project => Boolean(p));
 
-export const projects: Project[] = (() => {
+/** Every project the admin can show or hide, in site order (hidden ones included). */
+export const allProjects: Project[] = (() => {
  const mapped = rawProjects.filter((base) => !REMOVED_SLUGS.has(base.slug)).map((base) => {
  const extras = caseStudyData[base.slug];
  const competitive = competitorsData[base.slug];
@@ -1907,6 +1910,8 @@ export const projects: Project[] = (() => {
  const leftovers = mapped.filter((p) => !order.includes(p.slug as (typeof order)[number]));
  return [...ordered, ...leftovers];
 })();
+
+export const projects: Project[] = allProjects.filter((p) => !HIDDEN_SET.has(p.slug));
 
 export const websiteProjects = bySlug(WEBSITE_SLUGS);
 export const corporateProjects = bySlug(CORPORATE_SLUGS);

@@ -738,7 +738,12 @@ export function Home() {
           <p className="font-mono text-xs text-muted">
             © {new Date().getFullYear()} {SITE.name}. Designed & built with care.
           </p>
-          <p className="font-mono text-xs text-muted">{SITE.location}</p>
+          <p className="flex items-center gap-4 font-mono text-xs text-muted">
+            <span>{SITE.location}</span>
+            <Link to="/admin" className="underline-offset-4 hover:text-text hover:underline">
+              admin
+            </Link>
+          </p>
         </div>
       </footer>
     </>
