@@ -69,6 +69,8 @@ export interface Project {
   secondaryEmbedFigmaUrl?: string;
   embedFigmaLabel?: string;
   liveUrl?: string;
+  /** Full-width walkthrough video at the top of the project page (replaces the side hero). */
+  heroVideo?: { src: string; poster?: string };
   impact: string;
   client: string;
   timeline: string;

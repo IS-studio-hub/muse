@@ -211,9 +211,31 @@ export function ProjectPage() {
 
       <main>
         <article>
+        {project.heroVideo && (
+          <div className="page-gutter pt-28 md:pt-32">
+            <video
+              key={project.heroVideo.src}
+              src={project.heroVideo.src}
+              poster={project.heroVideo.poster}
+              className="aspect-[3810/1676] w-full rounded-2xl border border-border bg-surface object-contain"
+              controls
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              aria-label={`${project.title} walkthrough`}
+            />
+          </div>
+        )}
+
         {/* Hero */}
         <section className="relative border-b border-border">
-          <div className="page-gutter grid w-full items-center gap-8 pb-12 pt-32 md:pb-16 md:pt-36 lg:grid-cols-[1fr_1.1fr] lg:gap-4">
+          <div
+            className={`page-gutter grid w-full items-center gap-8 pb-12 md:pb-16 lg:gap-4 ${
+              project.heroVideo ? "pt-10" : "pt-32 md:pt-36 lg:grid-cols-[1fr_1.1fr]"
+            }`}
+          >
             <div className="flex flex-col justify-end">
               <p className="font-mono text-xs uppercase tracking-widest text-accent">
                 {project.role}, {project.year}
@@ -254,6 +276,7 @@ export function ProjectPage() {
               )}
             </div>
 
+            {!project.heroVideo && (
             <div className="relative h-[48vh] min-h-[340px] overflow-hidden rounded-2xl border border-border bg-surface lg:h-[64vh] lg:min-h-[460px]">
               {heroMedia?.type === "video" ? (
                 <video
@@ -275,6 +298,7 @@ export function ProjectPage() {
                 />
               ) : null}
             </div>
+            )}
           </div>
         </section>
 

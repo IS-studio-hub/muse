@@ -1801,6 +1801,52 @@ const rawProjects = [
  ],
  },
  {
+ slug: "oilandwater",
+ title: "Oil + Water",
+ shortTitle: "Oil + Water",
+ subtitle: "A botanical skincare store that shows how its oil is made",
+ description:
+ "Website for Oil + Water, a Brooklyn botanical skincare brand: a scroll-through story of the Face + Hair Oil, shop and product pages, mission, journal and ingredient glossary.",
+ year: "2026",
+ role: "Website Designer & Builder",
+ tags: ["Website", "Ecommerce", "Storytelling"],
+ accent: "#EDDB80",
+ gridSpan: "half",
+ image: projectImg("oilandwater"),
+ heroVideo: {
+ src: assetPath("/projects/oilandwater/walkthrough.mp4"),
+ poster: assetPath("/projects/oilandwater/poster.jpg"),
+ },
+ gallery: [
+ {
+ type: "image" as const,
+ src: projectImg("oilandwater"),
+ caption: "Oil + Water: Simplicity. Purity. Sustainability.",
+ },
+ ],
+ liveUrl: "https://is-studio-hub.github.io/oilandwaterbk/",
+ overview:
+ "Designed and built Oil + Water as a calm, editorial storefront where the brand’s ingredients and values are as easy to explore as its products.",
+ challenge:
+ "A small-batch skincare brand has to earn trust before it sells. The site needed to show what goes into the bottle without slowing down shopping.",
+ process: [
+ { phase: "01", title: "Tell the product story", description: "Opened on a six-step scroll that builds the Face + Hair Oil one ingredient at a time." },
+ { phase: "02", title: "Design the shop", description: "Laid out category filters, sets, product details and pairings on a quiet grid." },
+ { phase: "03", title: "Ship the experience", description: "Published the live site on GitHub Pages." },
+ ],
+ deliverables: [
+ "Ecommerce website",
+ "Scroll-driven product story",
+ "Shop and product page system",
+ "Mission, journal and glossary pages",
+ ],
+ outcomes: [
+ "Live Oil + Water website",
+ "A clear path from ingredient story to product",
+ "One visual system across shop and editorial pages",
+ ],
+ },
+ {
  slug: "ozint",
  title: "OZINT Security Group",
  shortTitle: "OZINT Security",
@@ -1836,6 +1882,7 @@ export const WEBSITE_SLUGS = [
  "sewer-squad",
  "lonely-ghost",
  "ava",
+ "oilandwater",
 ] as const;
 
 export const CORPORATE_SLUGS = [

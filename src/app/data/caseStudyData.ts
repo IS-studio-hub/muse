@@ -6134,6 +6134,53 @@ export const caseStudyData: Record<string, CaseStudyExtras> = {
  closing: "A plumbing company should feel like someone on the way, not a contact form that waits until morning.",
  },
 
+ oilandwater: {
+ impact:
+ "Designed and built Oil + Water as an editorial storefront that shows how the Face + Hair Oil comes together before asking anyone to buy it.",
+ client: "IS Studio",
+ timeline: "Ecommerce website · 2026",
+ team: "Website Designer & Builder",
+ tools: ["Figma", "Scroll storytelling", "Ecommerce", "GitHub Pages"],
+ liveUrl: "https://is-studio-hub.github.io/oilandwaterbk/",
+ context:
+ "Oil + Water makes minimalist, unisex botanical formulas in micro batches in Brooklyn: vegan-friendly, cruelty-free and sustainably packaged.",
+ goals: [
+ "Make ingredients easy to understand",
+ "Keep shopping simple across face, body and hair",
+ "Give the brand’s environmental commitments their own space",
+ ],
+ research: [
+ { title: "Ingredients build trust", description: "Skincare buyers want to know what is inside. Showing it step by step answers that up front." },
+ { title: "Values need room", description: "Sourcing, packaging and tree planting read better as pages of their own than as badges." },
+ ],
+ insights: [
+ "Large serif type and generous space let the products carry the page",
+ "A scroll story turns an ingredient list into something worth reading",
+ ],
+ solutions: [
+ { title: "Six-step product story", description: "The hero builds the Face + Hair Oil from bottle to finish as you scroll.", image: p("oilandwater", "grid/02-finish.png") },
+ { title: "Sets and shop", description: "Featured sets and category filters make the range quick to scan.", image: p("oilandwater", "grid/03-sets.png") },
+ { title: "Mission pages", description: "Environment, ingredients and community are laid out side by side.", image: p("oilandwater", "grid/05-mission.png") },
+ ],
+ learnings: [
+ "Storytelling and shopping can share one calm system",
+ "A single accent color is enough to mark where you are",
+ ],
+ metrics: [
+ { value: "6 steps", label: "Product story" },
+ { value: "Shop + sets", label: "One catalog" },
+ { value: "Journal", label: "Editorial content" },
+ ],
+ mediaGrid: [
+ { type: "image", src: p("oilandwater", "grid/01-hero.png"), caption: "Homepage" },
+ { type: "image", src: p("oilandwater", "grid/02-finish.png"), caption: "Product story: the finish" },
+ { type: "image", src: p("oilandwater", "grid/03-sets.png"), caption: "Featured sets" },
+ { type: "image", src: p("oilandwater", "grid/04-shop.png"), caption: "Shop grid" },
+ ],
+ image: p("oilandwater", "grid/01-hero.png"),
+ closing: "Show what goes in, and the product can stay simple.",
+ },
+
  "lonely-ghost": {
  impact:
  "Designed and shipped Lonely Ghost as a conversational storefront with Max as the host for product questions, brand story, contact and live calls.",
