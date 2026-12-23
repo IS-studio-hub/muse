@@ -1562,7 +1562,7 @@ const rawProjects = [
  gallery: [
  { type: "image" as const, src: projectImg("isstudio"), caption: "IS Experience House site" },
  ],
- liveUrl: "https://is-studio-hub.github.io/isstudio/",
+ liveUrl: "https://novifaro.ca/",
  overview:
  "Designed a minimal studio site that leads with identity, showreel energy and a direct path to conversation.",
  challenge:

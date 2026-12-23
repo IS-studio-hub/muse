@@ -5728,7 +5728,7 @@ export const caseStudyData: Record<string, CaseStudyExtras> = {
  timeline: "Studio website · 2025",
  team: "Website Designer & Builder",
  tools: ["Figma", "Studio brand web", "Interaction design", "Responsive UI"],
- liveUrl: "https://is-studio-hub.github.io/isstudio/",
+ liveUrl: "https://novifaro.ca/",
  context:
  "IS Experience House needed a digital home that felt like the practice: confident, concise and easy to reach.",
  goals: [
