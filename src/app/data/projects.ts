@@ -1859,6 +1859,11 @@ const rawProjects = [
  accent: "#D6246E",
  gridSpan: "half",
  image: projectImg("3d-portfolio"),
+ heroVideo: {
+ src: assetPath("/projects/3d-portfolio/walkthrough.mp4"),
+ poster: assetPath("/projects/3d-portfolio/poster.jpg"),
+ aspect: "2918 / 1690",
+ },
  gallery: [
  {
  type: "image" as const,

@@ -217,7 +217,8 @@ export function ProjectPage() {
               key={project.heroVideo.src}
               src={project.heroVideo.src}
               poster={project.heroVideo.poster}
-              className="aspect-[3810/1676] w-full rounded-2xl border border-border bg-surface object-contain"
+              style={{ aspectRatio: project.heroVideo.aspect ?? "3810 / 1676" }}
+              className="w-full rounded-2xl border border-border bg-surface object-contain"
               controls
               autoPlay
               muted

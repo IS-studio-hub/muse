@@ -70,7 +70,7 @@ export interface Project {
   embedFigmaLabel?: string;
   liveUrl?: string;
   /** Full-width walkthrough video at the top of the project page (replaces the side hero). */
-  heroVideo?: { src: string; poster?: string };
+  heroVideo?: { src: string; poster?: string; aspect?: string };
   impact: string;
   client: string;
   timeline: string;
