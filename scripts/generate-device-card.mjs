@@ -3,7 +3,7 @@
  * Compose a homepage card (desktop browser + phone, same layout as the AVA card)
  * from a live site.
  *   node scripts/generate-device-card.mjs <slug> <url> [waitMs]
- * Env: HIDE_TEXT="text in a pop-up to remove"  SCROLL=600
+ * Env: HIDE_TEXT="text in a pop-up to remove"  SCROLL=600  CLICK="button label to press first"  GPU=1 (WebGL sites)
  */
 import { chromium } from "playwright";
 import fs from "node:fs";
@@ -13,7 +13,7 @@ import { fileURLToPath } from "node:url";
 
 // HIDE_TEXT hides a pop-up containing that text; SCROLL scrolls down (px) before capturing.
 const [slug, url, wait = "4000"] = process.argv.slice(2);
-const { HIDE_TEXT, SCROLL } = process.env;
+const { HIDE_TEXT, SCROLL, CLICK, GPU } = process.env;
 if (!slug || !url) {
   console.error("usage: node scripts/generate-device-card.mjs <slug> <url> [waitMs]");
   process.exit(1);
@@ -21,13 +21,20 @@ if (!slug || !url) {
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "public/projects", slug, "card.png");
 
-const browser = await chromium.launch({ channel: "chrome" });
+const browser = await chromium.launch({
+  channel: "chrome",
+  args: GPU ? ["--use-angle=metal", "--enable-gpu", "--ignore-gpu-blocklist"] : [],
+});
 
 async function shot(options) {
   const context = await browser.newContext(options);
   const page = await context.newPage();
   await page.goto(url, { waitUntil: "load", timeout: 60000 });
   await page.waitForTimeout(Number(wait));
+  if (CLICK) {
+    await page.getByRole("button", { name: CLICK }).first().click({ timeout: 60000 });
+    await page.waitForTimeout(Number(wait));
+  }
   if (SCROLL) {
     await page.mouse.wheel(0, Number(SCROLL));
     await page.waitForTimeout(2500);

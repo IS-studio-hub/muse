@@ -6181,6 +6181,53 @@ export const caseStudyData: Record<string, CaseStudyExtras> = {
  closing: "Show what goes in, and the product can stay simple.",
  },
 
+ "3d-portfolio": {
+ impact:
+ "Designed and built Novifaro’s portfolio as a 3D coast you explore by hovercraft, with every project still one click from plain text.",
+ client: "Novifaro",
+ timeline: "Interactive website · 2026",
+ team: "Website Designer & Builder",
+ tools: ["Three.js", "Rapier", "Vite", "GitHub Pages"],
+ liveUrl: "https://is-studio-hub.github.io/3d-portfolio/",
+ context:
+ "Novifaro is a Toronto studio for websites, marketing and AI systems. Its portfolio is a stretch of coast: visitors take a hovercraft out and see what the studio has built.",
+ goals: [
+ "Make browsing the work feel like exploring",
+ "Keep the way to projects, about and contact obvious",
+ "Offer the same content without the game",
+ ],
+ research: [
+ { title: "Play needs signposts", description: "Arrows painted on the sand and a labelled map show where each island is from the first screen." },
+ { title: "Not everyone wants to drive", description: "A text version gives the projects and contact details to anyone in a hurry." },
+ ],
+ insights: [
+ "A place is easier to remember than a list",
+ "Exploration works best when nothing important is hidden behind it",
+ ],
+ solutions: [
+ { title: "An island for each section", description: "Projects, about, play and contact are places on one map.", image: p("3d-portfolio", "grid/01-map.png") },
+ { title: "Home bay", description: "The drive starts on a beach that points to every destination.", image: p("3d-portfolio", "grid/02-home-bay.png") },
+ { title: "Time of day", description: "Visitors can switch the light, and the coast changes from day to dusk and night.", image: p("3d-portfolio", "grid/04-night.png") },
+ ],
+ learnings: [
+ "A playful site still needs a fast way through",
+ "Controls have to be shown before they are needed",
+ ],
+ metrics: [
+ { value: "65", label: "Objects to find" },
+ { value: "3 inputs", label: "Keys, controller, touch" },
+ { value: "Text mode", label: "Full content without driving" },
+ ],
+ mediaGrid: [
+ { type: "image", src: p("3d-portfolio", "grid/02-home-bay.png"), caption: "Home bay" },
+ { type: "image", src: p("3d-portfolio", "grid/01-map.png"), caption: "The coast map" },
+ { type: "image", src: p("3d-portfolio", "grid/03-dusk.png"), caption: "Dusk on the water" },
+ { type: "image", src: p("3d-portfolio", "grid/04-night.png"), caption: "Night mode" },
+ ],
+ image: p("3d-portfolio", "grid/01-map.png"),
+ closing: "A portfolio can be somewhere you go, as long as you can still find your way.",
+ },
+
  "lonely-ghost": {
  impact:
  "Designed and shipped Lonely Ghost as a conversational storefront with Max as the host for product questions, brand story, contact and live calls.",

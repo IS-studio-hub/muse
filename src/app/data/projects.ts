@@ -1847,6 +1847,48 @@ const rawProjects = [
  ],
  },
  {
+ slug: "3d-portfolio",
+ title: "Novifaro Coast",
+ shortTitle: "Novifaro Coast",
+ subtitle: "A studio portfolio you explore by hovercraft",
+ description:
+ "A 3D portfolio for Novifaro laid out as a stretch of coast: drive a hovercraft between islands for projects, about, play and contact, or read it all as plain text.",
+ year: "2026",
+ role: "Website Designer & Builder",
+ tags: ["3D Website", "Three.js", "Interactive"],
+ accent: "#D6246E",
+ gridSpan: "half",
+ image: projectImg("3d-portfolio"),
+ gallery: [
+ {
+ type: "image" as const,
+ src: projectImg("3d-portfolio"),
+ caption: "Novifaro Coast: take the hovercraft out",
+ },
+ ],
+ liveUrl: "https://is-studio-hub.github.io/3d-portfolio/",
+ overview:
+ "Designed and built Novifaro’s portfolio as a playable coast, where each part of the studio has its own island.",
+ challenge:
+ "A studio that builds websites needs more than a list of them. It had to be memorable to explore without locking anyone out of the content.",
+ process: [
+ { phase: "01", title: "Map the coast", description: "Gave projects, about, play and contact their own islands around a home bay." },
+ { phase: "02", title: "Build the drive", description: "Built the world with Three.js and Rapier physics, with keyboard, controller and touch controls." },
+ { phase: "03", title: "Keep it readable", description: "Added a map, a menu and a plain text version of the whole site." },
+ ],
+ deliverables: [
+ "Interactive 3D website",
+ "Island map and navigation",
+ "Collectibles and challenges",
+ "Text version of all content",
+ ],
+ outcomes: [
+ "Live explorable Novifaro portfolio",
+ "Playable on keyboard, controller and phone",
+ "Every project also readable as text",
+ ],
+ },
+ {
  slug: "ozint",
  title: "OZINT Security Group",
  shortTitle: "OZINT Security",
@@ -1883,6 +1925,7 @@ export const WEBSITE_SLUGS = [
  "lonely-ghost",
  "ava",
  "oilandwater",
+ "3d-portfolio",
 ] as const;
 
 export const CORPORATE_SLUGS = [
