@@ -6228,6 +6228,53 @@ export const caseStudyData: Record<string, CaseStudyExtras> = {
  closing: "A portfolio can be somewhere you go, as long as you can still find your way.",
  },
 
+ rumors: {
+ impact:
+ "Designed and built Rumors, a Toronto celebrity sightings site where readers send tips in writing or by voice.",
+ client: "Rumors",
+ timeline: "Website · 2026",
+ team: "Website Designer & Builder",
+ tools: ["Responsive Web", "Editorial Design", "Railway"],
+ liveUrl: "https://rumors-production.up.railway.app/",
+ context:
+ "Rumors publishes first-hand celebrity sightings from real places around Toronto, from Yorkville patios to King West dining rooms. Stories are personal, unverified accounts shared for entertainment.",
+ goals: [
+ "Make the most talked-about story obvious",
+ "Let readers send a tip without friction",
+ "Review every tip before it goes up",
+ ],
+ research: [
+ { title: "Gossip is scanned first", description: "A lead story and a numbered trending list show what matters before any scrolling." },
+ { title: "Some stories are easier to tell aloud", description: "Readers can record or upload a voice note instead of typing." },
+ ],
+ insights: [
+ "Who, where and when should be readable at a glance",
+ "A tip line needs clear rules about photos and privacy",
+ ],
+ solutions: [
+ { title: "Trending front page", description: "Ranked by reads and comments, weighted toward fresh stories.", image: p("rumors", "grid/01-home.png") },
+ { title: "Story page", description: "A short summary box sits above the full account.", image: p("rumors", "grid/03-story.png") },
+ { title: "Send a rumor", description: "Text, voice and photo in one form, with location data removed from photos.", image: p("rumors", "grid/04-submit.png") },
+ ],
+ learnings: [
+ "Editorial structure makes reader stories easier to trust and follow",
+ "Moderation belongs in the design from the start",
+ ],
+ metrics: [
+ { value: "6", label: "Story categories" },
+ { value: "3 min", label: "Voice tips" },
+ { value: "Reviewed", label: "Every tip" },
+ ],
+ mediaGrid: [
+ { type: "image", src: p("rumors", "grid/01-home.png"), caption: "Trending front page" },
+ { type: "image", src: p("rumors", "grid/02-directory.png"), caption: "Categories and who was spotted" },
+ { type: "image", src: p("rumors", "grid/05-category.png"), caption: "Category page" },
+ { type: "image", src: p("rumors", "grid/04-submit.png"), caption: "Send us a rumor" },
+ ],
+ image: p("rumors", "grid/01-home.png"),
+ closing: "A local story is better when you know who, where and when.",
+ },
+
  "lonely-ghost": {
  impact:
  "Designed and shipped Lonely Ghost as a conversational storefront with Max as the host for product questions, brand story, contact and live calls.",

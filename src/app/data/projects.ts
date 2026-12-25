@@ -1894,6 +1894,48 @@ const rawProjects = [
  ],
  },
  {
+ slug: "rumors",
+ title: "Rumors",
+ shortTitle: "Rumors",
+ subtitle: "Toronto celebrity sightings and rumours",
+ description:
+ "A local gossip site where readers share first-hand celebrity sightings around Toronto, in writing or by voice, with every tip reviewed before it goes up.",
+ year: "2026",
+ role: "Website Designer & Builder",
+ tags: ["Website", "Editorial", "Community"],
+ accent: "#C8154A",
+ gridSpan: "half",
+ image: projectImg("rumors"),
+ gallery: [
+ {
+ type: "image" as const,
+ src: projectImg("rumors"),
+ caption: "Rumors on desktop and mobile",
+ },
+ ],
+ liveUrl: "https://rumors-production.up.railway.app/",
+ overview:
+ "Designed and built a Toronto sightings site with a trending front page, story pages and a reader submission form.",
+ challenge:
+ "Reader stories had to be easy to send and fun to read, while staying clear that they are personal, unverified accounts.",
+ process: [
+ { phase: "01", title: "Organise the city", description: "Grouped stories into six categories, from hot spots to nightlife, and tagged who was spotted and where." },
+ { phase: "02", title: "Design the read", description: "Built an editorial layout with a summary box for who, where and when on each story." },
+ { phase: "03", title: "Open the tip line", description: "Added a form for written or recorded tips, reviewed before publishing." },
+ ],
+ deliverables: [
+ "Responsive editorial website",
+ "Trending front page",
+ "Story and category pages",
+ "Tip form with voice recording and photo upload",
+ ],
+ outcomes: [
+ "Live Toronto sightings site",
+ "Tips by text or voice",
+ "Clear note that sightings are unverified",
+ ],
+ },
+ {
  slug: "ozint",
  title: "OZINT Security Group",
  shortTitle: "OZINT Security",
@@ -1931,6 +1973,7 @@ export const WEBSITE_SLUGS = [
  "ava",
  "oilandwater",
  "3d-portfolio",
+ "rumors",
 ] as const;
 
 export const CORPORATE_SLUGS = [
